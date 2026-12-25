@@ -1,0 +1,81 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>狄尔斯–阿尔德反应｜六个碳怎样成环</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:#172f38;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1160px;margin:auto;padding:3vh 22px}header,.bar,.tags,nav{display:flex;align-items:center;gap:10px}header{justify-content:space-between;margin-bottom:18px;flex-wrap:wrap}small{font-weight:700;color:#08776d;letter-spacing:1.5px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);line-height:1.5}header p{color:#53686e;font-size:15px}.formula{font:bold 22px Georgia;color:#116b61;background:#e2eee4;border-radius:12px;padding:14px 20px}
+article{border:1px solid #d6dfdc;background:white;border-radius:20px;overflow:hidden}button,select{font:inherit;font-size:15px;font-weight:bold;border:1px solid #d2dedb;border-radius:9px;background:white;color:inherit;padding:9px 14px;cursor:pointer}button:hover{border-color:#187e72}button:disabled{opacity:.4;cursor:default}nav{padding:13px;border-bottom:1px solid #dee6e3}nav button{flex:1;border:0;color:#506369}nav button[aria-current=true]{background:#dff2e9;color:#065d54}nav span{font:600 14px Arial;margin-right:9px}.grid{display:grid;grid-template-columns:66% 34%}figure{margin:0;background:radial-gradient(#dce3dd .85px,transparent 1px) 0 0/19px 19px,#fcfdf9;padding:14px 0;display:flex;flex-direction:column;justify-content:space-between}svg{display:block;width:100%;max-height:465px}svg text{font:600 23px Arial,"Microsoft YaHei",sans-serif}figcaption{text-align:center;font-size:14px;color:#4b6566;padding:0 5px}.tags{padding:0 19px;font-size:14px;gap:18px;flex-wrap:wrap}.tags b:before{content:"";display:inline-block;background:currentColor;width:10px;height:10px;border-radius:50%;margin-right:6px}
+section{border-left:1px solid #dde6e1;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:12px}h2{font-size:23px;line-height:1.4}.trace{display:grid;gap:6px}.trace button{text-align:left;padding:9px 12px;font-size:15px;border-color:#dde5e5}.trace button:before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-right:10px;border-radius:50%}.trace [aria-pressed=true]{border-color:var(--c);background:#f6f8f7}aside{background:#edf5ef;border-radius:12px;font-size:14px;padding:12px 14px}#sub{color:#50676b;font-size:14px}.bar{padding:14px 20px;border-top:1px solid #dfe6e2}.bar button{white-space:nowrap}#play{background:#105e55;color:white;min-width:108px}input{accent-color:#0f7063;cursor:pointer}input[type=range]{flex:1;min-width:50px}label{font-size:14px;white-space:nowrap}details{margin:15px 0;background:white;padding:14px 18px;border-radius:14px;font-size:15px}summary{cursor:pointer;font-weight:bold}details p{margin-top:10px}a{color:#09675d}
+@media(max-width:860px){main{padding:15px 10px}.formula{display:none}header{margin-bottom:12px}header p{font-size:13px}article{display:flex;flex-direction:column}.grid{display:contents}section{order:3;padding:16px;border-top:1px solid #dce6e1;gap:8px}.bar{order:2;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 4px}.bar button,select{font-size:13px;padding:8px}#play{min-width:72px}input[type=range]{order:-1;flex-basis:95%}nav{gap:0;padding:5px}nav button{font-size:13px;padding:6px 0}nav span{display:block;margin:0}.tags{font-size:12px;padding:0 10px;gap:12px}figcaption,label{font-size:12px}h2{font-size:20px}svg{max-height:370px}}
+</style>
+<main><header><div><small>第四章　/　三（3）　　DIELS–ALDER</small><h1>三对 π 电子怎样同时成环？</h1><p>1,3-丁二烯与顺丁烯二酸二甲酯的 [4+2] 环加成</p></div><div class="formula">4π + 2π → 2σ + π</div></header>
+<article><nav aria-label="动画关键帧"></nav><div class="grid"><figure>
+<div class="tags"><b style="color:#08776a">共轭二烯 · 4 个碳</b><b style="color:#734db2">亲双烯体 · 2 个碳</b></div>
+<svg viewBox="0 0 800 490" role="img" aria-label="两个分子形成环己烯衍生物"></svg><figcaption></figcaption></figure>
+<section><small id="index"></small><h2></h2><p id="ex"></p>
+<div id="sub">点击任一行，单独突出一对电子的去向</div>
+<div class="trace"><button style="--c:#c44d22">C₁=C₂　→　C₁—C₆　新 σ 键</button><button style="--c:#226bc4">C₅=C₆　→　C₄—C₅　新 σ 键</button><button style="--c:#a13784">C₃=C₄　→　C₂=C₃　新 π 键</button></div>
+<aside id="note"></aside></section></div>
+<div class="bar"><button id="play">▶ 播放</button><button id="back">上一步</button><button id="next">下一步</button><input type="range" min="0" max="400" value="0" aria-label="动画进度"><select aria-label="速度"><option value=".5">0.5 倍速</option><option selected value="1">1 倍速</option><option value="2">2 倍速</option></select><label><input type="checkbox" checked> 弯箭头</label><label><input type="checkbox" checked> 编号</label></div></article>
+<details><summary>为什么留下 C₂=C₃？两个酯基为什么仍在同侧？</summary>
+<p>原料的 C₂—C₃ 已有一根 σ 键。成环时这里又形成一根 π 键，合起来就是双键。原来的三根双键都变成了单键。</p>
+<p>亲双烯体的两个碳从同一面参与成环，两个 —CO₂CH₃ 的相对位置保留。原料中它们都在双键右侧，产物中用两条实楔线表示都朝向观察者。若换成反式原料，产物中的两个酯基也会是反式。</p>
+<p>数字用于追踪碳原子，和产物的正式命名编号分开。弯箭头从原 π 键指向新键的位置。动画用二维投影和键的深浅表示变化，圆点示意电子对，不能当成电子的实际运动轨迹。过渡态没有独立的中间产物。参阅 <a href="https://openstax.org/books/organic-chemistry/pages/30-5-cycloaddition-reactions">OpenStax 有机化学 · 环加成</a>。</p></details></main>
+<script>
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],svg=$('svg'),range=$('input'),[curves,nums]=all('input[type=checkbox]');
+const stages=[
+['转动','先把两个端点转到同侧','观察绿色的四个碳。绕 C₂—C₃ 单键转动，让 C₁ 和 C₄ 移到同一侧，二烯就能同时接触另一个分子的两端。','这里只转单键。s-反式和 s-顺式描述单键两侧的构象，与双键的 E/Z 构型不同。','s-反式　·　按播放，观察 C₁ 绕单键转动'],
+['对齐','二烯摆成 s-顺式','C₁ 和 C₄ 像一对张开的钳口。右边的 C₆ 对准 C₁，C₅ 对准 C₄。两个酯基都在紫色双键的右侧。','先找成环的两个端点。每个端点都要和亲双烯体上的一个碳形成新键。','s-顺式　·　两端靠近亲双烯体'],
+['画箭头','从三条 π 键各画一根弯箭头','沿三个弯箭头绕一圈，六个电子共同参与反应。你可以点选下方任一行，再点一次恢复全部。','三根箭头画在同一个反应步骤里。单独高亮只为看清每一对电子的去向。','反应前　·　三对电子按同一方向循环移动'],
+['成环','三处成键同时进行','两端的 C₁—C₆ 和 C₄—C₅ 正在形成，左侧 C₂—C₃ 之间也开始多出一根 π 键。原来三根 π 键同时减弱。','这是一次协同反应。这里暂停的是过渡态示意，没有先生成碳正离子或自由基。','过渡态示意　·　虚线表示部分成键'],
+['产物','六元环中保留一根双键','新双键在 C₂ 和 C₃ 之间。两个酯基都用实楔线表示，说明它们都朝向你，保留了原来的顺式关系。','产物为顺式环己-4-烯-1,2-二甲酸二甲酯。记住两端成环，中间成双键。','顺式产物　·　两条实楔线都朝向观察者']
+];
+let t=0,focus=-1,playing=false,last=0,raf,cache=-1;
+stages.forEach(([s],i)=>{let b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'</span>'+s;b.onclick=()=>jump(i);$('nav').append(b)});
+const clamp=v=>Math.max(0,Math.min(1,v)),ease=v=>.5-.5*Math.cos(Math.PI*clamp(v)),lerp=(a,b,v)=>a+(b-a)*v;
+const colors=['#c44d22','#226bc4','#a13784'],G='#08776a',P='#734db2',K='#213c41';
+function draw(){
+let id=t<.93?0:t<1.95?1:t<2.7?2:t<3.97?3:4;
+if(cache!==id){cache=id;let v=stages[id];$('#index').textContent='0'+(id+1)+' / 05';$('h2').textContent=v[1];$('#ex').textContent=v[2];$('#note').textContent=v[3];$('figcaption').textContent=v[4];all('nav button').forEach((e,j)=>e.setAttribute('aria-current',id===j))}
+$('#back').disabled=t<=0;$('#next').disabled=t>=4;range.value=t*100;
+all('.trace button').forEach((e,j)=>e.setAttribute('aria-pressed',focus===j));
+let turn=ease(t),approach=ease(t-1),r=ease((t-2.42)/1.16),X=lerp(633,535,approach)-50*r;
+let c=[null,[95+260*turn,95],[225,170],[225,320],[355,395],[X,320],[X,170]];
+let s='<defs>'+colors.map((col,j)=>'<marker id="a'+j+'" markerWidth="5.2" markerHeight="5.2" refX="4.6" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5L1.2 2.5Z" fill="'+col+'"/></marker>').join('')+'</defs>';
+function text(x,y,word,col=K,size=25,op=1){s+='<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" fill="'+col+'" opacity="'+op+'" style="font-size:'+size+'px">'+word+'</text>'}
+function circle(x,y,rad,col,op=1){s+='<circle cx="'+x+'" cy="'+y+'" r="'+rad+'" fill="'+col+'" opacity="'+op+'"/>'}
+function line(a,b,col,w=5,op=1,dash=''){s+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+col+'" stroke-linecap="round" stroke-width="'+w+'" opacity="'+op+'" stroke-dasharray="'+dash+'"/>'}
+function bond(i,j){line(c[i],c[j],i>4?P:G,6)}
+function shaded(j){return focus===-1||focus===j?1:.14}
+function shift(i,j,offset){let [x,y]=c[i],[u,v]=c[j],d=Math.hypot(u-x,v-y),a=(u-x)/d,b=(v-y)/d;return [[x+25*a-offset*b,y+25*b+offset*a],[u-25*a-offset*b,v-25*b+offset*a]]}
+function changed(ends,j,f,old){if(f<=0)return;let col=focus===j?colors[j]:old?j===1?P:G:K;line(...ends,col,5.8,f*(focus<0||focus===j?1:.42),f<.96?'9 9':'')}
+if(t<1){let depth=Math.sin(Math.PI*turn);circle(...c[1],17+depth*17,'#b9eada',depth*.8);s+='<path d="M95 65 Q225 -10 355 65" stroke="#65a99b" stroke-width="2.5" stroke-dasharray="5 7" fill="none"/>';text(225,24,'绕单键旋转',G,18);line(c[2],c[3],G,19,.12)}
+bond(1,2);bond(2,3);bond(3,4);bond(5,6);
+let top=shift(2,1,17*(2*turn-1)),bottom=shift(3,4,-17),right=shift(6,5,17);
+changed(top,0,1-r,true);changed(right,1,1-r,true);changed(bottom,2,1-r,true);
+changed([c[1],c[6]],0,r,false);changed([c[4],c[5]],1,r,false);changed(shift(2,3,-17),2,r,false);
+for(let sign of [-1,1]){
+let y=245+75*sign,x2=X+63,y2=y+sign*53,wd=12*r;
+line([X,y],[x2,y2],P,4.6,1-r);
+s+='<polygon points="'+[X,y]+' '+[x2-wd*.65,y2+sign*wd*.76]+' '+[x2+wd*.65,y2-sign*wd*.76]+'" fill="'+P+'"/>';
+text(x2+21,y2+sign*24,'CO₂CH₃',P,26)}
+for(let j=1;j<7;j++){let [x,y]=c[j],col=j<5?G:P;circle(x,y,20,'#fcfdf9');text(x,y,'C',col,30);
+if(nums.checked){let dx=[0,0,-39,-39,0,34,34][j],dy=[0,-36,0,0,36,-8,8][j];circle(x+dx,y+dy,15,j<5?'#d8eee7':'#ece5f7');text(x+dx,y+dy,j,col,21)}}
+if(t>=1.98&&t<3.94&&curves.checked){
+let alpha=1-ease((t-3.5)/.44);
+let paths=[[298.5,147.2,374,226,(355+X)/2,132.5],[X-17,245,X-125,257,(355+X)/2,357.5],[299,343,376,254,242,245]];
+paths.forEach(([x,y,h,k,z,w],j)=>{
+let a=shaded(j)*alpha;
+s+='<path d="M'+x+' '+y+' Q'+h+' '+k+' '+z+' '+w+'" fill="none" stroke="'+colors[j]+'" stroke-width="4" stroke-linecap="round" opacity="'+a+'" marker-end="url(#a'+j+')"/>';
+let p=.005+.92*r,q=1-p,xx=q*q*x+2*p*q*h+p*p*z,yy=q*q*y+2*p*q*k+p*p*w;
+for(let v of [-1,1]){circle(xx+v*5,yy,5.7,'white',a);circle(xx+v*5,yy,4.2,colors[j],a)}
+})}
+if(t<1.98){text(217,454,'1,3-丁二烯',G,22);text(X,454,'顺丁烯二酸二甲酯',P,21)}
+if(t>=3.94){text(647,245,'同面',P,23);text(113,245,'新双键',G,21)}
+svg.innerHTML=s}
+function stop(){playing=false;cancelAnimationFrame(raf);$('#play').textContent=t===4?'↻ 重播':'▶ 播放'}
+function jump(x){t=Math.max(0,Math.min(4,x));stop();draw()}
+function frame(now){if(!playing)return;let speed=t<2?3200:t<2.42?7200:6200;t+=Math.min(100,Math.max(0,now-last))*Number($('select').value)/speed;last=now;if(t>=4){jump(4);return}draw();raf=requestAnimationFrame(frame)}
+function play(){if(playing){stop();return}if(t===4)t=0;last=performance.now();playing=true;$('#play').textContent='Ⅱ 暂停';raf=requestAnimationFrame(frame)}
+$('#play').onclick=play;$('#next').onclick=()=>jump(Math.floor(t)+1);$('#back').onclick=()=>jump(Math.ceil(t)-1);range.oninput=()=>jump(range.value/100);curves.onchange=draw;nums.onchange=draw;
+all('.trace button').forEach((e,i)=>e.onclick=()=>{focus=focus===i?-1:i;curves.checked=true;jump(t<2||t>3.5?2:t)});
+document.onkeydown=e=>{if(/INPUT|BUTTON|SELECT|SUMMARY/.test(e.target.tagName))return;if(e.code==='Space'){e.preventDefault();play()}if(e.key==='ArrowRight')$('#next').click();if(e.key==='ArrowLeft')$('#back').click()};draw()
+</script></html>
+

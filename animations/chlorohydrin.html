@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>水为什么从背面进攻？｜有机化学 03</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#183332;font:16px/1.75 "Microsoft YaHei",sans-serif}main{max-width:1100px;margin:auto;padding:4vh 24px}small{color:#08776b;font-weight:bold;letter-spacing:2px}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,42px);letter-spacing:-1px}header p,footer{color:#526666}nav,.actions,.quiz{display:flex;gap:8px}nav{margin:24px 0 12px}button{cursor:pointer;border:1px solid #cddad5;background:white;border-radius:10px;padding:10px 16px;font:inherit;color:inherit;font-weight:bold}button:hover{border-color:#077b70}button:disabled{opacity:.4;cursor:default}nav button{flex:1;padding:10px 0}button[aria-pressed=true],.primary{background:#105e55;color:white}article{background:white;border-radius:20px;overflow:hidden;border:1px solid #d9e2dc;display:grid;grid-template-columns:59% 41%}figure{margin:0;background:radial-gradient(#dedfd6 .8px,transparent 1px) 0 0/18px 18px,#fcfdf9;display:flex;flex-direction:column;justify-content:center;position:relative}svg{width:100%;display:block}figcaption{font-size:14px;text-align:center;padding:10px 5px 18px}aside{padding:30px;display:flex;flex-direction:column;gap:14px}h2{font-size:24px;line-height:1.45}aside p{min-height:112px}.note{padding:14px;background:#eaf5ef;border-radius:10px;font-size:15px}.actions{margin-top:auto;flex-wrap:wrap}.actions button{flex:1;padding:9px 4px;font-size:15px}.quiz{margin:16px 0;align-items:center;flex-wrap:wrap;background:#fff;padding:15px 22px;border-radius:15px}.quiz strong{margin-right:auto}.quiz button{font-size:14px;padding:6px 12px}output{width:100%;color:#096b60}output:empty{display:none}footer{font-size:13px}text{font-family:Arial,"Microsoft YaHei",sans-serif;font-weight:bold}.flow{stroke-dasharray:9 5;animation:run 1s linear infinite}@keyframes run{to{stroke-dashoffset:-28}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}@media(max-width:760px){article{display:block}main{padding:16px 12px}aside{padding:18px;gap:10px}aside p{min-height:0}nav button{font-size:13px}nav{gap:4px;margin-top:14px}h2{font-size:21px}figcaption{font-size:12px}header p{font-size:14px}}
+</style>
+<main><header><small>有机化学　/　第三章 · 三（5）</small><h1>水为什么从背面进攻？</h1><p>1-甲基环戊烯与氯水反应　·　沿着你手绘图里的五元环，盯住带甲基的 C₁。</p></header>
+<nav></nav><article><figure><svg viewBox="0 0 580 405" role="img" aria-label="反应结构示意"></svg><figcaption>深色线是碳环　 ·　 <b style="color:#087765">绿色是氯</b>　 ·　 <b style="color:#1461bd">蓝色是水或羟基</b></figcaption></figure>
+<aside aria-live="polite"><small id="count"></small><h2></h2><p id="ex"></p><div class="note"></div><div class="actions"><button id="prev">← 上一步</button><button id="play">▶ 播放</button><button id="next" class="primary">下一步 →</button></div></aside></article>
+<section class="quiz"><strong>试一试　水进攻 C₁ 时，哪根键会断？</strong><button>C₁—C₂</button><button>C₁—Cl</button><button>C₂—Cl</button><output aria-live="polite"></output></section>
+<footer>斜视图用来区分环的两面，键角仅作示意。最后一步切换到纸面楔线式。可用键盘 ← → 切换步骤。</footer></main>
+<script>
+const $=s=>document.querySelector(s),g='#087765',b='#1461bd',r='#bf5029',k='#223d3b';
+const steps=[
+['形成氯桥','先看双键上的电子','双键的 π 电子靠近 Cl₂ 中较近的氯。Cl—Cl 键断开，远端的氯带走一对电子成为 Cl⁻。近端氯用孤对电子与另一个碳成键。','画弯箭时，从电子对出发。图中三个箭头表示同一步发生的电子转移。'],
+['背面进攻','背面在哪儿？从 C₁ 看过去','绿色的氯同时连着两个碳。沿着 Cl 到 C₁ 的方向继续往外看，蓝色的水就在另一头。这里的“背面”是相对于 C₁—Cl 键说的。','为什么选 C₁？它多连了一个甲基，在不对称氯桥里带有较多的部分正电荷，更容易受到水的进攻。'],
+['打开氯桥','一根键形成，一根键断开','水的氧把孤对电子给 C₁，同时 C₁—Cl 键的电子回到 Cl。水从这根键的反方向靠近，孤对电子与这根键的反键轨道重叠得更好，开环更容易。','看橙色这条边。断的是小三角形右边的 C₁—Cl 键。你手绘图最后一步要补回 C₁—C₂ 这条边，五元环始终闭合。'],
+['脱去质子','氧先连着两个氢','开桥后，Cl 留在 C₂ 上。水的氧连着 C₁ 和两个 H，共三根键，所以写成 —OH₂⁺。另一分子水接走一个 H⁺，得到 —OH 和 H₃O⁺。','碳和氧之间的键保留下来。脱去质子不会改变氧在环的哪一面。'],
+['画出反式','Cl 和 OH 分居环的两面','现在正对纸面看。实楔朝向你，虚楔远离你。Cl 和 OH 一虚一实，互为反式。CH₃ 与 Cl 在同一面。','产物为 2-氯-1-甲基环戊烷-1-醇。氯也能从另一面成桥，两种对映体等量生成，得到外消旋体。']];
+let n=1,timer,flip=false;
+const line=(x,y,X,Y,c=k,w=5,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-dasharray="'+d+'"/>',
+txt=(x,y,s,c=k,z=25)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" text-anchor="middle" dominant-baseline="central" font-size="'+z+'">'+s+'</text>',
+atom=(x,y,s,c=k)=>'<circle cx="'+x+'" cy="'+y+'" r="25" fill="'+(c==g?'#d9f3e6':c==b?'#e0edff':'#e6ede8')+'"/>'+txt(x,y,s,c),
+arr=(d,c)=>'<path class="flow" d="'+d+'" fill="none" stroke="'+c+'" stroke-width="3.3" marker-end="url(#m'+c.slice(1)+')"/>',
+wedge=(x,y,X,Y,c,front)=>{let a=(Y-y)/Math.hypot(X-x,Y-y)*12,h=(x-X)/Math.hypot(X-x,Y-y)*12;if(front)return '<polygon fill="'+c+'" points="'+[x,y]+' '+[X+a,Y+h]+' '+[X-a,Y-h]+'"/>';let s='';for(let i=1;i<=9;i++){let u=i/9,p=x+(X-x)*u,q=y+(Y-y)*u;s+=line(p+a*u,q+h*u,p-a*u,q-h*u,c,3)}return s};
+function draw(){
+let s='<defs>'+[b,r,g].map(c=>'<marker id="m'+c.slice(1)+'" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="'+c+'"/></marker>').join('')+'</defs>';
+if(n<4){
+s+='<path d="M214 210H354L315 284L161 309L111 251Z" stroke="'+k+'" stroke-width="5" stroke-linejoin="round" fill="#e5ede993"/>'+line(354,210,464,190)+txt(498,186,'CH₃');
+if(n===0)s+=line(220,225,345,225)+line(284,96,406,96,g)+atom(284,96,'Cl',g)+atom(406,96,'Cl',g)+arr('M300 206 Q354 150 303 117',b)+arr('M345 91 Q363 44 402 68',g)+arr('M259 100 Q192 102 211 180',g)+txt(254,101,'••',g,16)+txt(113,54,'双键与氯反应',g,18);
+if(n===1||n===2){
+s+=line(214,210,284,100,g)+line(284,100,354,210,n===2?r:g,5,n===2?'9 8':'')+atom(284,100,'Cl⁺',g)+txt(284,48,'氯桥 · 环的一面',g,18)+txt(92,145,'Cl⁻',g,21)+line(435,337,410,371,b,3)+line(435,337,475,343,b,3)+txt(401,382,'H',b,22)+txt(487,345,'H',b,22)+atom(435,337,'O',b)+txt(415,314,'••',b,17);
+if(n===1)s+=line(372,238,412,301,b,3,'5 8')+txt(283,363,'水 · 环的另一面',b,18)+txt(464,264,'沿键的反方向',b,17);
+else s+=arr('M411 310 Q370 296 361 240',b)+arr('M324 156 Q373 98 315 98',r)+txt(431,119,'断键',r,19)+txt(329,319,'成键',b,19);
+}
+if(n===3)s+=line(214,210,185,100,g)+atom(185,100,'Cl',g)+line(354,210,417,311,b)+txt(435,332,'OH₂⁺',b,30)+txt(215,362,'另一分子水接走 H⁺',b,18)+txt(321,65,'氯留在 C₂ 上',g,19);
+s+=atom(214,210,'C₂')+atom(354,210,'C₁');
+}else{
+s+='<path d="M207 167H357L403 298L282 377L161 298Z" fill="#eaf1ec" stroke="'+k+'" stroke-width="5"/>'+wedge(207,167,153,76,g,flip)+wedge(357,167,350,65,b,!flip)+wedge(357,167,458,113,k,flip)+txt(139,53,'Cl',g,29)+txt(348,39,'OH',b,29)+txt(496,100,'CH₃')+atom(207,167,'C₂')+atom(357,167,'C₁')+txt(282,246,'反式',k,24)+txt(282,284,flip?'Cl 朝前 · OH 朝后':'Cl 朝后 · OH 朝前',k,17)}
+$('svg').innerHTML=s; $('svg').setAttribute('aria-label',steps[n][2]);$('#count').textContent='步骤 0'+(n+1)+' / 05';$('h2').textContent=steps[n][1];$('#ex').textContent=steps[n][2];$('.note').textContent=steps[n][3];
+document.querySelectorAll('nav button').forEach((e,i)=>e.setAttribute('aria-pressed',i===n));$('#prev').disabled=n===0;$('#next').textContent=n===4?'换对映体':'下一步 →';$('#play').textContent=timer?'Ⅱ 暂停':'▶ 播放'}
+function go(i){clearInterval(timer);timer=null;n=Math.max(0,Math.min(i,4));draw()}
+steps.forEach((a,i)=>{let e=document.createElement('button');e.textContent=a[0];e.onclick=()=>go(i);$('nav').append(e)});
+$('#prev').onclick=()=>go(n-1);$('#next').onclick=()=>{if(n===4)flip=!flip;go(n+1)};
+$('#play').onclick=()=>{if(timer)return go(n);if(n===4)n=0;timer=setInterval(()=>{if(++n===4)go(4);else draw()},6500);draw()};
+document.onkeydown=e=>{if(e.key==='ArrowRight')go(n+1);if(e.key==='ArrowLeft')go(n-1)};
+document.querySelectorAll('.quiz button').forEach((e,i)=>e.onclick=()=>{$('output').textContent=['再看五元环的上边。双键变成单键，C₁ 和 C₂ 仍相连。','答对了！水进攻哪个碳，那个碳与桥氯之间的键就断开。','Cl 最后留在 C₂ 上，所以这根键会保留。'][i];go(2)});draw();
+</script></html>

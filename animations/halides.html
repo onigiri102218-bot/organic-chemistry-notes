@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>卤代烃 · 四道反应动画</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:#172f38;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1160px;margin:auto;padding:3vh 22px}header,.bar,.tags,nav{display:flex;align-items:center;gap:10px}header{justify-content:space-between;margin-bottom:18px;flex-wrap:wrap}small{font-weight:700;color:#08776d;letter-spacing:1.5px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);line-height:1.5}header p{color:#53686e;font-size:15px}.formula{font:bold 22px Georgia;color:#116b61;background:#e2eee4;border-radius:12px;padding:14px 20px}
+article{border:1px solid #d6dfdc;background:white;border-radius:20px;overflow:hidden}button,select{font:inherit;font-size:15px;font-weight:bold;border:1px solid #d2dedb;border-radius:9px;background:white;color:inherit;padding:9px 14px;cursor:pointer}button:hover{border-color:#187e72}button:disabled{opacity:.4;cursor:default}nav{padding:13px;border-bottom:1px solid #dee6e3}nav button{flex:1;border:0;color:#506369}nav button[aria-current=true]{background:#dff2e9;color:#065d54}nav span{font:600 14px Arial;margin-right:9px}.grid{display:grid;grid-template-columns:66% 34%}figure{margin:0;background:radial-gradient(#dce3dd .85px,transparent 1px) 0 0/19px 19px,#fcfdf9;padding:14px 0;display:flex;flex-direction:column;justify-content:space-between}svg{display:block;width:100%;max-height:465px}svg text{font:600 23px Arial,"Microsoft YaHei",sans-serif}figcaption{text-align:center;font-size:14px;color:#4b6566;padding:0 5px}.tags{padding:0 19px;font-size:14px;gap:18px;flex-wrap:wrap}.tags b:before{content:"";display:inline-block;background:currentColor;width:10px;height:10px;border-radius:50%;margin-right:6px}
+section{border-left:1px solid #dde6e1;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:12px}h2{font-size:23px;line-height:1.4}.trace{display:grid;gap:6px}.trace button{text-align:left;padding:9px 12px;font-size:15px;border-color:#dde5e5}.trace button:before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-right:10px;border-radius:50%}.trace [aria-pressed=true]{border-color:var(--c);background:#f6f8f7}aside{background:#edf5ef;border-radius:12px;font-size:14px;padding:12px 14px}#sub{color:#50676b;font-size:14px}.bar{padding:14px 20px;border-top:1px solid #dfe6e2}.bar button{white-space:nowrap}#play{background:#105e55;color:white;min-width:108px}input{accent-color:#0f7063;cursor:pointer}input[type=range]{flex:1;min-width:50px}label{font-size:14px;white-space:nowrap}details{margin:15px 0;background:white;padding:14px 18px;border-radius:14px;font-size:15px}summary{cursor:pointer;font-weight:bold}details p{margin-top:10px}a{color:#09675d}
+@media(max-width:860px){main{padding:15px 10px}.formula{display:none}header{margin-bottom:12px}header p{font-size:13px}article{display:flex;flex-direction:column}.grid{display:contents}section{order:3;padding:16px;border-top:1px solid #dce6e1;gap:8px}.bar{order:2;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 4px}.bar button,select{font-size:13px;padding:8px}#play{min-width:72px}input[type=range]{order:-1;flex-basis:95%}nav{gap:0;padding:5px}nav button{font-size:13px;padding:6px 0}nav span{display:block;margin:0}.tags{font-size:12px;padding:0 10px;gap:12px}figcaption,label{font-size:12px}h2{font-size:20px}svg{max-height:370px}}
+nav button{padding:9px 0}section{gap:15px}.pick{display:flex;gap:6px}.pick button{font-size:14px;flex:1;padding:8px 0}.pick [aria-pressed=true]{background:#e5f3ee;border-color:#108277}aside b{color:#087368}.tags{gap:12px}#cap{color:#496265}svg{max-height:455px}@media(max-width:860px){.tags{font-size:11px;gap:9px}nav button{font-size:12px}.bar{gap:5px}section{gap:10px}.bar button{padding:8px 7px}}
+.routes{display:flex;gap:4px;background:#e1ebe5;padding:5px;border-radius:14px}.routes button{border:0;background:transparent}.routes [aria-pressed=true],.pick [aria-pressed=true]{background:#105e55;color:#fff}svg{max-height:490px}section{gap:12px}h2{font-size:22px}aside{min-height:100px}.tags{font-size:13px}.tips{padding:18px 22px;background:white;border-radius:15px;margin-top:16px}.tips h2{font-size:19px}.tips ol{padding-left:22px;margin:10px 0 0;columns:2;column-gap:42px}.tips li{break-inside:avoid;margin-bottom:10px;font-size:15px}.tips li::marker{color:#097b70;font-weight:700}.pick button{min-width:0}#res{font-size:14px;color:#53676b}#caption{font-size:14px}@media(max-width:860px){.routes{width:100%}.routes button{flex:1;font-size:14px;padding:7px 2px}.tips ol{columns:1}.tags{font-size:11px}.bar{gap:5px}nav button{padding:6px 0}section{gap:8px}aside{min-height:0}#caption{font-size:12px}}.routes{display:grid;grid-template-columns:repeat(4,1fr)}.routes button{padding:10px}#eq{font-weight:bold;color:#105e55;overflow-wrap:anywhere}svg text{paint-order:stroke;stroke:#fcfdf9;stroke-width:4px}#caption{min-height:42px} @media(max-width:640px){.routes{grid-template-columns:1fr 1fr}.routes button{padding:6px}.bar button{padding:6px}.tags{gap:7px}}
+</style><main><header><div><small>第七章　/　二　　完成反应 01 — 04</small><h1>卤代烃的四个反应</h1><p>沿着蓝色弯箭头，从电子对出发，找到新键的位置。</p></div><div class="routes"><button>01　环氧化物</button><button>02　合成醚</button><button>03　生成腈</button><button>04　引入氘</button></div></header>
+<article><nav></nav><div class="grid"><figure><div class="tags"><b style="color:#245ac1">电子对移动</b><b style="color:#087b68">新键</b><b style="color:#c45125">断开的键</b></div><svg viewBox="0 0 720 370" role="img"></svg><figcaption id="caption"></figcaption></figure>
+<section aria-live="polite"><small id="ix"></small><h2 id="title"></h2><p id="ex"></p><aside><b>容易踩的坑</b><p id="tip"></p></aside></section></div>
+<div class="bar"><button id="play"></button><button id="prev">上一步</button><button id="next">下一步</button><input type="range" min="0" step=".001" value="0" aria-label="动画进度"><select aria-label="播放速度"><option value=".35">0.35×</option><option value=".6">0.6×</option><option selected value="1">1×</option><option value="1.5">1.5×</option></select><label><input type="checkbox" checked> 弯箭头</label></div></article>
+<div class="tips"><small>本题方程式</small><p id="eq"></p><p id="sub"></p></div></main>
+<script>
+const $=s=>document.querySelector(s),svg=$('svg'),bar=$('input[type=range]'),check=$('input[type=checkbox]'),routes=[...document.querySelectorAll('.routes button')];
+const data=[
+['CH₃CH₂CH(OH)CH₂Br + NaOH → 1,2-环氧丁烷 + NaBr + H₂O','三元环的三个顶点是原来的羟基氧、CH 和 CH₂。',[
+['夺取质子','先让氧带上负电','OH⁻ 的孤对电子指向羟基上的 H。原 O—H 键的电子留给底物的氧，生成醇盐和水。','OH⁻ 在这一步充当碱。以后留在环里的氧来自底物原有的羟基。','先看两支箭头，氢转移时电子留在原来的氧上。'],
+['分子内取代','氧进攻旁边的 CH₂','O⁻ 从 C—Br 键的背面进攻 CH₂。新 C—O 键形成的同时，C—Br 键断裂，Br⁻ 离去。','三元环虽然有张力，邻卤醇仍能通过分子内 SN2 反应关环。','氧和 CH₂ 已经由同一个 CH 连在一起，只差最后一条边。'],
+['产物','得到 1,2-环氧丁烷','沿三角形走一圈，依次是 O、CH、CH₂。乙基留在环外，四个碳都保留。','没有游离碳正离子，也没有碳骨架重排。','环内是两个碳和一个氧。']]],
+['C₆H₅ONa + ClCH₂CH(OH)CH₂OH → C₆H₅OCH₂CH(OH)CH₂OH + NaCl','苯氧负离子的氧连接苯环和三碳链。',[
+['识别反应位点','哪一个氧进攻？','苯酚钠提供苯氧负离子。找到带负电的氧，再找到直接连 Cl 的一级碳。','链上还有两个中性羟基。这里按题意画苯氧负离子的直接取代。','绿色虚线标出将要连接的两个原子。'],
+['背面进攻','一边成键，一边断键','苯氧负离子用孤对电子进攻 CH₂，C—Cl 键电子同时归 Cl。这是威廉姆森合成醚的 SN2 步骤。','不能让 Cl⁻ 先离去形成一级碳正离子。','两支弯箭头表示同一步中的两对电子。'],
+['产物','生成 3-苯氧基丙烷-1,2-二醇','从苯环向右读，连接顺序是 Ph—O—CH₂—CH(OH)—CH₂OH。','苯环和侧链之间隔着一个氧。两个原有的醇羟基都保留。','Ph 表示苯基，绿色键是新形成的醚键。']]],
+['(环己-1-烯-1-基)—CH₂I + NaCN → (环己-1-烯-1-基)—CH₂C≡N + NaI','按题目预期的直接取代路径展示。环上双键位置保持不变。',[
+['找到侧链','先找 I 连着谁','碘连在环外的 CH₂ 上。这个碳紧挨双键，是一级烯丙位碳。NaCN 提供 CN⁻。','双键在环内，I 并未直接连在双键碳上。','注意环外还有一个 CH₂。'],
+['碳端进攻','用 CN⁻ 的碳端成键','氰根碳端的孤对电子进攻 CH₂，C—I 键电子同时移向 I，生成 I⁻。','看准进攻端。碳端连接得到 —C≡N，若由氮端连接则会是异腈。','跟着绿色的 C 看，它将成为腈基碳。'],
+['产物','数一数，多了一个碳','原来有环上六个碳和侧链一个碳。氰根再带来一个碳，产物共有八个碳。','保留 —CH₂—。把 —C≡N 直接接到环上会少一个碳。','侧链从 —CH₂I 变成 —CH₂C≡N。']]],
+['p-FC₆H₄Br + Mg → p-FC₆H₄MgBr（A）　｜　A + D₂O → p-FC₆H₄D（B）+ MgBrOD','第一步用无水乙醚，第二步再加重水。p 表示对位，D 是氘。',[
+['形成 A','镁进入 C—Br 键','在无水乙醚中，芳基溴化物和 Mg 形成格氏试剂。图中只展示键的净变化，省略金属表面的电子转移过程。','这一步保留 C—F 键。若过早加入水，形成的格氏试剂会被消耗。','净变化示意　·　无水乙醚中形成 C—Mg 和 Mg—Br 两条键。'],
+['加入 D₂O','A 的芳基碳富电子','C—Mg 键极化为 Cδ⁻—Mgδ⁺。这对键电子指向重水中的 D，同时 O—D 键的电子回到氧上。','这是酸碱反应。D 接在原来连 Mg 的碳上，另一个 D 留在 OD 中。','A 为对氟苯基溴化镁。蓝箭头从 C—Mg 键出发。'],
+['得到 B','原来连 Br 的位置换成 D','产物 B 是对氘代氟苯。把第一帧和最后一帧对照，芳环与 F 都没有变。','换成普通水就会得到氟苯。D₂O 在这里用来标记形成 C—D 键的位置。','Br → MgBr → D　·　始终追踪同一个芳环碳。']]]];
+let q=0,pos=0,run=false,last=0,out='',t,u,i;
+const K='#183644',G='#087b68',R='#c45125',B='#245ac1',P='#864491',cl=x=>Math.max(0,Math.min(1,x)),ease=x=>cl(x)**2*(3-2*cl(x));
+function txt(x,y,s,c=K,f=27,a=1){out+='<text text-anchor="middle" x="'+x+'" y="'+(y+f*.34)+'" style="font-size:'+f+'px" fill="'+c+'" opacity="'+a+'">'+s+'</text>'}
+function line(x,y,X,Y,c=K,a=1,d=''){out+='<path d="M'+x+' '+y+' L'+X+' '+Y+'" stroke="'+c+'" stroke-width="3.5" stroke-linecap="round" opacity="'+a+'" stroke-dasharray="'+d+'"/>'}
+function arrow(d){if(check.checked&&i<2&&t<.68)out+='<path d="M'+d+'" stroke="'+B+'" stroke-width="3" fill="none" marker-end="url(#head)" opacity="'+cl((.68-t)*6)+'" pathLength="1" stroke-dasharray="1" stroke-dashoffset="'+(.78*(1-ease(t/.43)))+'"/>'}
+function ring(x,y,r,ar=true){let p=(j,h)=>[x+h*Math.cos(j*Math.PI/3),y+h*Math.sin(j*Math.PI/3)];for(let j=0;j<6;j++){line(...p(j,r),...p(j+1,r));if(j===0||ar&&j%2===0)line(...p(j,r-12),...p(j+1,r-12))}}
+function epox(){
+let a=i?1:u,b=i===0?0:i===1?u:1;
+txt(175,116,'CH₃CH₂');line(230,116,263,116);txt(292,116,'CH');line(316,116,392,116);txt(430,116,'CH₂');line(301,135,350,213);txt(360,232,'O',G);txt(379,215,'⁻',G,25,a*(1-b));
+let x=500+68*b,y=53-15*b;line(451,97,x-21,y+16,R,1-b);txt(x,y,b>.75?'Br⁻':'Br',R);
+line(372,214,419,137,G,b);line(379,232,427+84*a,232,R,1-a);txt(446+84*a,232,'H',P);txt(590,232,'OH',B);txt(620,215,'⁻',B,23,1-a);line(459+84*a,232,563,232,G,a);
+if(!i){txt(557,232,':',B,23,1-u);arrow('554 226 Q500 161 459 218');arrow('402 227 Q390 178 363 210')}
+if(i===1){txt(355,204,'••',G,15,1-b);arrow('357 200 Q350 144 404 133');arrow('474 74 Q432 16 478 47')}
+txt(360,320,i===2?'1,2-环氧丁烷   +   NaBr   +   H₂O':'Na⁺ 为旁观离子',G,21)}
+function sub(){
+let b=i===0?0:i===1?u:1,X=365,Y=192,h=165+116*b;
+if(q===1){ring(h-92,Y,61);line(h-31,Y,h-16,Y);txt(h,Y,'O',G);txt(h+12,Y-20,'⁻',G,25,1-b);line(X+24,Y+10,440,258);txt(533,271,'CH(OH)CH₂OH',K,25)}
+else{ring(225,261,62,false);line(287,261,343,207);h=561-116*b;txt(h,Y,'C',G);txt(h-12,Y-21,'⁻',G,24,1-b);for(let z of [-7,0,7])line(h+17,Y+z,h+63,Y+z);txt(h+82,Y,'N')}
+let k=q===1?1:-1,L=X+k*(114+79*b);txt(X,Y,'CH₂');line(X+k*33,Y,L-k*23,Y,R,1-b);txt(L,Y-53*b,(q===1?'Cl':'I')+(b>.75?'⁻':''),R);
+line(h+k*19,Y,X-k*33,Y,G,b);if(!i)line(h+k*35,Y,X-k*37,Y,G,.6,'5 8');
+txt(h+k*21,Y,':',G,25,1-b);
+if(i===1){arrow((q===1?'186 181 Q250 75 346 168':'540 181 Q476 75 383 168'));arrow(q===1?'437 187 Q461 121 478 170':'293 187 Q269 121 253 170')}
+txt(360,48,i===2?(q===1?'醚   +   NaCl':'腈   +   NaI'):(q===1?'苯氧负离子  +  3-氯丙烷-1,2-二醇':'一级烯丙基碘化物  +  氰根离子'),K,21);txt(360,335,i===2?(q===1?'Ph—O—CH₂—CH(OH)—CH₂OH':'环上 6 C  +  CH₂  +  腈基碳  =  8 C'):'图中省略 Na⁺',G,20)}
+function mg(){
+let a=i?1:u,b=i===0?0:i===1?u:1;
+ring(203,202,82);line(121,202,76,202);txt(55,202,'F');let x=356+103*b,y=76+126*a+60*b,z=377+75*a+103*b;
+line(285,202,z-27,202,R,1-a);txt(z,202+60*b,'Br');txt(x,y,'Mg',P);
+line(285,202,x-28,y,i?R:G,a*(1-b));line(x+27,y,z-22,202+60*b,G,a);
+if(i){txt(278,173,'δ−',P,18,1-b);txt(361,239,'δ+',P,18,1-b);
+let X=391-36*b,Y=84+118*b;txt(X,Y,'D',G);line(285,202,X-19,Y,G,b);
+txt(471+50*b,84+59*b,'O',B);txt(551+50*b,84+59*b,'D');line(490+50*b,84+59*b,532+50*b,84+59*b);line(X+19,Y,452+50*b,84+59*b,R,1-b);line(459+50*b,102+59*b,x+12,y-25,G,b);
+if(i===1){arrow('308 198 Q300 101 372 87');arrow('431 78 Q457 32 470 64')}}
+txt(360,332,i===0?'无水乙醚　·　只展示净键变换':i===1?'A   +   D₂O':'B   +   MgBrOD',G,22)}
+function draw(){i=Math.min(2,Math.floor(pos));t=pos-i;u=ease((t-.44)/.46);let s=data[q][2][i];out='<defs><marker id="head" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="'+B+'" d="M0 0L7 3.5L0 7Z"/></marker></defs>';[epox,sub,sub,mg][q]();svg.innerHTML=out;svg.setAttribute('aria-label',s[1]);['title','ex','tip','caption'].forEach((id,j)=>$('#'+id).textContent=s[j+1]);$('#ix').textContent='反应 0'+(q+1)+'　 /　步骤 0'+(i+1)+' · 03';bar.value=pos;$('#prev').disabled=pos===0;$('#next').disabled=i===2;$('#play').textContent=run?'Ⅱ 暂停':pos===2?'↻ 重播':'▶ 播放';document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-current',i===j))}
+function seek(v){run=false;pos=Math.max(0,Math.min(2,v));draw()}
+function load(n){q=n;routes.forEach((b,j)=>b.setAttribute('aria-pressed',q===j));$('nav').innerHTML=data[q][2].map((s,j)=>'<button onclick="seek('+j+')"><span>0'+(j+1)+'</span>'+s[0]+'</button>').join('');$('#eq').textContent=data[q][0];$('#sub').textContent=data[q][1];bar.max=2;seek(0)}
+routes.forEach((b,j)=>b.onclick=()=>load(j));bar.oninput=()=>seek(+bar.value);check.onchange=draw;$('#prev').onclick=()=>seek(Math.ceil(pos)-1);$('#next').onclick=()=>seek(i+1);
+$('#play').onclick=()=>{if(pos===2)pos=0;run=!run;last=performance.now();draw()};
+function tick(now){if(run){pos=Math.min(2,pos+Math.max(0,Math.min(100,now-last))*$('select').value/4650);last=now;if(pos===2)run=false;draw()}requestAnimationFrame(tick)}load(0);tick(0)
+</script>
+

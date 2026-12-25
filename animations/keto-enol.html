@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>丁-1-炔水合｜从三键到羰基</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#192f38;font:16px/1.75 "Microsoft YaHei",sans-serif}main{max-width:990px;margin:auto;padding:5vh 22px}small{font-weight:bold;color:#156d65;letter-spacing:2px}h1{font-size:clamp(26px,4vw,42px);margin:6px 0}p,h2{margin:0}header p{color:#51636a}nav,footer{display:flex;gap:8px;margin:22px 0 12px}button{font:inherit;font-weight:bold;cursor:pointer;border:1px solid #cdd7d2;border-radius:10px;padding:10px 14px;background:white;color:inherit}nav button{flex:1}button:hover{border-color:#156d65}button[aria-pressed=true],#next{background:#135953;color:white}article{background:white;border:1px solid #dce1d9;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:56% 44%}figure{background:radial-gradient(#dce5de .8px,transparent 1px) 0 0/18px 18px,#fcfdf9;margin:0;display:grid;align-content:center}svg{width:100%;font-family:Arial,sans-serif;font-weight:bold}figcaption{text-align:center;font-size:14px;padding:0 8px 20px;color:#48635d}section{padding:28px;display:flex;flex-direction:column;gap:14px;min-height:370px}h2{font-size:23px}aside{padding:14px;background:#edf6f2;border-radius:10px;font-size:15px}footer{margin:auto 0 0}footer button{flex:1}button:disabled{opacity:.35;cursor:default}details{margin-top:16px;background:white;border-radius:14px;padding:16px 20px}summary{cursor:pointer;font-weight:bold}details p{margin-top:10px}.pair{font:bold clamp(14px,3vw,23px) Arial;text-align:center;margin:18px 0;color:#135953}#switch{color:#a44520;border-color:#e9bf9e;background:#fff8ee} @media(max-width:720px){main{padding:18px 12px}article{display:block}section{min-height:0;padding:17px;gap:10px}nav button{font-size:14px;padding:9px 0}figcaption{padding-bottom:10px}h2{font-size:21px}details{padding:14px}}
+</style>
+<main><header><small>有机化学　/　第三章 · 三（9）</small><h1>丁-1-炔加水，为什么得到酮？</h1><p>先加一次水，得到烯醇。接着双键从两个碳之间移到碳和氧之间。</p></header>
+<nav><button>① 端炔</button><button>② 烯醇</button><button>③ 中间体</button><button>④ 酮</button></nav>
+<article><figure><svg viewBox="0 0 490 290" role="img"></svg><figcaption></figcaption></figure>
+<section aria-live="polite"><small id="num"></small><h2></h2><p id="body"></p><button id="switch">切换共振式</button><aside></aside><footer><button id="back">← 上一步</button><button id="next">下一步 →</button></footer></section></article>
+<details open><summary>为什么 C⁺ 和 O⁺ 都能画？</summary><div class="pair">CH₃CH₂–C⁺(OH)–CH₃　↔　CH₃CH₂–C(=O⁺H)–CH₃</div><p>左右两式中，每个原子连着谁都没变。氧提供一对孤对电子形成 C=O 后，正电荷就标在氧上。右式中碳和氧都满足八电子规则，因此贡献更大。</p><p><b>↔ 表示共振。</b>这两幅图描述同一个中间体。烯醇和酮之间则发生了氢的位置变化，属于互变异构。</p></details></main>
+<script>
+const $=s=>document.querySelector(s),ink='#192f38',teal='#007669',orange='#bc4c17',blue='#2964b8';
+let stage=0,minor=false;
+const data=[
+['三键先加一分子水','在 HgSO₄、稀硫酸和水的作用下，三键发生水合。按马氏方向，末端碳得到 H，内侧碳得到 OH。','看右端的 CH。下一步它会变成 CH₂，三键变成双键。','丁-1-炔　·　水合只展示净变化'],
+['羟基直接连在双键碳上','这就是烯醇。在酸性溶液中，双键从 H₃O⁺ 接受一个质子，末端 CH₂ 变成 CH₃。同时氧的孤对电子参与形成 C=O。','从这里开始是互变异构。没有第二分子水加到双键上。','烯醇　·　绿色标出羟基，蓝色标出末端碳上的氢'],
+['正电荷画在氧上','氧与碳形成双键，还与氢形成单键，共三根键，带一个正电荷。这就是质子化的丁-2-酮。','点上面的按钮，看看同一个中间体的另一种画法。注意氢的位置始终没变。','质子化的酮　·　主要共振式'],
+['氧失去一个质子','水分子接走氧上的 H⁺，原来 O—H 键的电子留给氧。氧恢复电中性，C=O 保留下来，同时再生 H₃O⁺。','最终得到丁-2-酮。这个分子在通常条件下以更稳定的酮式为主。','丁-2-酮　·　绿色双键就是羰基中的 C=O'],
+['正电荷也可以画在碳上','把 C=O 的 π 电子对画成氧的孤对电子，氧就变为中性。中间的碳只有三根单键，带正电，周围只有六个电子。','这是贡献较小的共振式。切换画法时没有发生新的反应。','质子化的酮　·　次要共振式']];
+const t=(x,y,v,c=ink,z=34)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" dominant-baseline="central" fill="'+c+'" font-size="'+z+'">'+v+'</text>',l=(x,y,X,Y,c=ink)=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="4" stroke-linecap="round"/>';
+function render(){let i=stage,d=data[minor?4:i],y=i?177:140;
+let s=t(109,y,'CH₃CH₂')+l(184,y,225,y)+t(246,y,'C')+l(267,y,351,y)+t(375,y,'C')+t(417,y,['H','H₂','H₃','H₃'][i],blue);
+if(i<2)s+=l(267,y-11,351,y-11);
+if(!i)s+=l(267,y+11,351,y+11)+t(249,222,'H₂O  /  HgSO₄  /  H₂SO₄',teal,21);
+else{let dbl=i===3||i===2&&!minor;s+=t(246,62,'O',teal)+l(dbl?240:246,88,dbl?240:246,150,teal);if(dbl)s+=l(252,88,252,150,teal);
+if(i<3)s+=l(270,62,306,62,teal)+t(329,62,'H',teal);
+if(i===2)s+=t(269,minor?150:36,'+',orange,27);
+if(i===1||minor)s+=t(214,62,'••',teal,18)+t(246,31,'••',teal,18);else s+=t(214,62,'••',teal,18)+(i===3?t(278,62,'••',teal,18):'');
+s+=t(245,246,['','下一步　+ H₃O⁺ → 生成中间体和 H₂O','下一步　水接走氧上的 H⁺','CH₃CH₂COCH₃'][i],teal,19)}
+$('svg').innerHTML=s;$('svg').setAttribute('aria-label',d[3]);$('figcaption').textContent=d[3];$('#num').textContent='步骤 0'+(i+1)+' / 04';$('h2').textContent=d[0];$('#body').textContent=d[1];$('aside').textContent=d[2];$('#switch').hidden=i!==2;$('#switch').textContent=minor?'切回 O⁺ 的画法':'看看 C⁺ 的画法';$('#back').disabled=!i;$('#next').textContent=i===3?'重新看 ↻':'下一步 →';document.querySelectorAll('nav button').forEach((e,j)=>e.setAttribute('aria-pressed',j===i))}
+function go(i){stage=i;minor=false;render()}
+document.querySelectorAll('nav button').forEach((e,j)=>e.onclick=()=>go(j));$('#back').onclick=()=>go(stage-1);$('#next').onclick=()=>go((stage+1)%4);$('#switch').onclick=()=>{minor=!minor;render()};render()
+</script></html>

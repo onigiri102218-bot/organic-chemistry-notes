@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第十章 · 醚与环氧化合物</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:#172f38;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1160px;margin:auto;padding:3vh 22px}header,.bar,.tags,nav{display:flex;align-items:center;gap:10px}header{justify-content:space-between;margin-bottom:18px;flex-wrap:wrap}small{font-weight:700;color:#08776d;letter-spacing:1.5px}h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,39px);line-height:1.5}header p{color:#53686e;font-size:15px}.formula{font:bold 22px Georgia;color:#116b61;background:#e2eee4;border-radius:12px;padding:14px 20px}
+article{border:1px solid #d6dfdc;background:white;border-radius:20px;overflow:hidden}button,select{font:inherit;font-size:15px;font-weight:bold;border:1px solid #d2dedb;border-radius:9px;background:white;color:inherit;padding:9px 14px;cursor:pointer}button:hover{border-color:#187e72}button:disabled{opacity:.4;cursor:default}nav{padding:13px;border-bottom:1px solid #dee6e3}nav button{flex:1;border:0;color:#506369}nav button[aria-current=true]{background:#dff2e9;color:#065d54}nav span{font:600 14px Arial;margin-right:9px}.grid{display:grid;grid-template-columns:66% 34%}figure{margin:0;background:radial-gradient(#dce3dd .85px,transparent 1px) 0 0/19px 19px,#fcfdf9;padding:14px 0;display:flex;flex-direction:column;justify-content:space-between}svg{display:block;width:100%;max-height:465px}svg text{font:600 23px Arial,"Microsoft YaHei",sans-serif}figcaption{text-align:center;font-size:14px;color:#4b6566;padding:0 5px}.tags{padding:0 19px;font-size:14px;gap:18px;flex-wrap:wrap}.tags b:before{content:"";display:inline-block;background:currentColor;width:10px;height:10px;border-radius:50%;margin-right:6px}
+section{border-left:1px solid #dde6e1;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:12px}h2{font-size:23px;line-height:1.4}.trace{display:grid;gap:6px}.trace button{text-align:left;padding:9px 12px;font-size:15px;border-color:#dde5e5}.trace button:before{content:"";display:inline-block;width:10px;height:10px;background:var(--c);margin-right:10px;border-radius:50%}.trace [aria-pressed=true]{border-color:var(--c);background:#f6f8f7}aside{background:#edf5ef;border-radius:12px;font-size:14px;padding:12px 14px}#sub{color:#50676b;font-size:14px}.bar{padding:14px 20px;border-top:1px solid #dfe6e2}.bar button{white-space:nowrap}#play{background:#105e55;color:white;min-width:108px}input{accent-color:#0f7063;cursor:pointer}input[type=range]{flex:1;min-width:50px}label{font-size:14px;white-space:nowrap}details{margin:15px 0;background:white;padding:14px 18px;border-radius:14px;font-size:15px}summary{cursor:pointer;font-weight:bold}details p{margin-top:10px}a{color:#09675d}
+@media(max-width:860px){main{padding:15px 10px}.formula{display:none}header{margin-bottom:12px}header p{font-size:13px}article{display:flex;flex-direction:column}.grid{display:contents}section{order:3;padding:16px;border-top:1px solid #dce6e1;gap:8px}.bar{order:2;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 4px}.bar button,select{font-size:13px;padding:8px}#play{min-width:72px}input[type=range]{order:-1;flex-basis:95%}nav{gap:0;padding:5px}nav button{font-size:13px;padding:6px 0}nav span{display:block;margin:0}.tags{font-size:12px;padding:0 10px;gap:12px}figcaption,label{font-size:12px}h2{font-size:20px}svg{max-height:370px}}
+nav button{padding:9px 0}section{gap:15px}.pick{display:flex;gap:6px}.pick button{font-size:14px;flex:1;padding:8px 0}.pick [aria-pressed=true]{background:#e5f3ee;border-color:#108277}aside b{color:#087368}.tags{gap:12px}#cap{color:#496265}svg{max-height:455px}@media(max-width:860px){.tags{font-size:11px;gap:9px}nav button{font-size:12px}.bar{gap:5px}section{gap:10px}.bar button{padding:8px 7px}}
+.routes{display:flex;gap:4px;background:#e1ebe5;padding:5px;border-radius:14px}.routes button{border:0;background:transparent}.routes [aria-pressed=true],.pick [aria-pressed=true]{background:#105e55;color:#fff}svg{max-height:490px}section{gap:12px}h2{font-size:22px}aside{min-height:100px}.tags{font-size:13px}.tips{padding:18px 22px;background:white;border-radius:15px;margin-top:16px}.tips h2{font-size:19px}.tips ol{padding-left:22px;margin:10px 0 0;columns:2;column-gap:42px}.tips li{break-inside:avoid;margin-bottom:10px;font-size:15px}.tips li::marker{color:#097b70;font-weight:700}.pick button{min-width:0}#res{font-size:14px;color:#53676b}#caption{font-size:14px}@media(max-width:860px){.routes{width:100%}.routes button{flex:1;font-size:14px;padding:7px 2px}.tips ol{columns:1}.tags{font-size:11px}.bar{gap:5px}nav button{padding:6px 0}section{gap:8px}aside{min-height:0}#caption{font-size:12px}}.routes{display:grid;grid-template-columns:repeat(4,1fr)}.routes button{padding:10px}#eq{font-weight:bold;color:#105e55;overflow-wrap:anywhere}svg text{paint-order:stroke;stroke:#fcfdf9;stroke-width:4px}#caption{min-height:42px} @media(max-width:640px){.routes{grid-template-columns:1fr 1fr}.routes button{padding:6px}.bar button{padding:6px}.tags{gap:7px}}
+.routes{width:100%;gap:6px;padding:7px}.routes button{padding:8px 2px;color:#335653;background:#ffffff95}.routes [aria-pressed=true]{background:#105e55;color:white}header{gap:13px}#sub{margin-top:5px}svg text{stroke-width:2.4px}nav{padding:8px}nav button{font-size:14px}.grid{min-height:410px}.tips{margin-top:11px}#caption{min-height:28px}aside{min-height:0}button:focus-visible{outline:2px solid #245ac1}@media(max-width:860px){nav button{font-size:12px}.routes button{font-size:13px;padding:5px 1px}header{gap:7px}.routes{gap:4px;padding:4px}nav{padding:4px}.tags{font-size:11px}#eq{font-size:14px}}
+</style><main><header><div><small>有机化学　 /　 第十章　·　反应机理</small><h1>醚与环氧化合物</h1><p>先找亲核原子，再看它进攻哪个碳。点步骤看完整弯箭头，按播放看键的变化。</p></div>
+<div class="routes"><button>一 ⑴　醇盐制醚</button><button>一 ⑵　构型保留</button><button>一 ⑶　关三元环</button><button>一 ⑷　氨开环</button><button>三 ⑶　苯基接入</button><button>三 ⑷　增长碳链</button><button>四 ⑴　酸催化开环</button><button>四 ⑵　碱催化开环</button></div></header><article><nav></nav><div class="grid"><figure><div class="tags"><b style="color:#245ac1">电子对移动</b><b style="color:#087b68">新键</b><b style="color:#c45125">断开的键</b></div><svg viewBox="0 0 720 370" role="img"></svg><figcaption id="caption"></figcaption><button id="mirror" style="align-self:center" hidden>换另一端进攻</button><button id="swap" style="align-self:center;color:#105e55" hidden></button></figure>
+<section aria-live="polite"><small id="ix"></small><h2 id="title"></h2><p id="ex"></p><aside><b>容易踩的坑</b><p id="tip"></p></aside></section></div>
+<div class="bar"><button id="play"></button><button id="prev">上一步</button><button id="next">下一步</button><input type="range" min="0" step=".001" value="0" aria-label="动画进度"><select aria-label="播放速度"><option value=".35">0.35×</option><option value=".6">0.6×</option><option selected value="1">1×</option><option value="1.5">1.5×</option></select><label><input type="checkbox" checked> 弯箭头</label></div></article>
+<div class="tips"><small>本题方程式</small><p id="eq"></p><p id="sub"></p></div></main>
+<script>
+const $=s=>document.querySelector(s),svg=$('svg'),bar=$('input[type=range]'),check=$('input[type=checkbox]'),routes=[...document.querySelectorAll('.routes button')];
+let end=2;const endPlus=()=>end+1;
+const data=[
+['C₆H₁₁CH₂Br + NaOCH(CH₃)CH₂CH₃ → C₆H₁₁CH₂OCH(CH₃)CH₂CH₃ + NaBr','C₆H₁₁ 是环己基。图中省略旁观离子 Na⁺。',[
+['找反应位点','先找环外的 CH₂','沿六元环右边的短线往外走，还有一个 CH₂ 才到 Br。这个 CH₂ 是一级碳，适合受亲核进攻。','判断几级碳要数直接连在带 Br 的碳上的碳原子。','圈出的 CH₂ 是进攻目标。'],
+['背面进攻','一边接氧，一边放走溴','丁-2-醇盐的氧用孤对电子从 C—Br 键背面进攻 CH₂。C—Br 键的电子同时归 Br。','这是协同的 SN2 反应。中间没有独立的一级碳正离子。','两支蓝箭头同时发生。'],
+['产物','醚氧连接两段碳链','新键位于环外 CH₂ 和醇盐氧之间。原有的 O—CH 键保留。','直接把氧画在六元环上，会丢掉一个碳。','沿环往外读　环己基—CH₂—O—CH(CH₃)CH₂CH₃']]],
+['CH₃CH₂I + NaOCH(CH₃)CH₂CH₃ → CH₃CH₂OCH(CH₃)CH₂CH₃ + NaI','产物是 2-乙氧基丁烷。虚楔指向纸面后，实楔朝向你。',[
+['辨认两个碳','哪个碳真正发生取代？','左边带 I 的 CH₂ 是反应中心。右边的手性碳连着 O、乙基、甲基和 H，它原有的四根键都保留。','SN2 的背面进攻只针对被进攻的碳。','对照原题，乙基在后，甲基在前。'],
+['背面进攻','氧进攻碘乙烷','氧的孤对电子进攻 CH₂，碘带走 C—I 键电子。留意右侧的楔形键，从头到尾都没动。','被进攻的 CH₂ 上有两个相同的 H，无法给它标 R/S。','变化发生在左侧的 C—I 键。'],
+['产物','右侧手性碳构型保留','把题图中 NaO 的位置换成 CH₃CH₂O。右边手性中心的空间排列和优先顺序都没有改变。','别把乙基与甲基的虚实楔互换。','新键是乙基与氧之间的键。']]],['CH₃CH₂CH(OH)CH₂Br + NaOH → 1,2-环氧丁烷 + NaBr + H₂O','三元环的三个顶点是原来的羟基氧、CH 和 CH₂。',[
+['夺取质子','先让氧带上负电','OH⁻ 的孤对电子指向羟基上的 H。原 O—H 键的电子留给底物的氧，生成醇盐和水。','OH⁻ 在这一步充当碱。以后留在环里的氧来自底物原有的羟基。','先看两支箭头，氢转移时电子留在原来的氧上。'],
+['分子内取代','氧进攻旁边的 CH₂','O⁻ 从 C—Br 键的背面进攻 CH₂。新 C—O 键形成的同时，C—Br 键断裂，Br⁻ 离去。','三元环虽然有张力，邻卤醇仍能通过分子内 SN2 反应关环。','氧和 CH₂ 已经由同一个 CH 连在一起，只差最后一条边。'],
+['产物','得到 1,2-环氧丁烷','沿三角形走一圈，依次是 O、CH、CH₂。乙基留在环外，四个碳都保留。','没有游离碳正离子，也没有碳骨架重排。','环内是两个碳和一个氧。']]],
+['环氧环己烷 + NH₃ → 反-2-氨基环己烷-1-醇（外消旋体）','图中环的两端等价。点图下按钮可切换进攻位置，比较两个对映体。',[
+['背面开环','氨从氧桥的另一面进攻','画成氧桥朝前。NH₃ 的氮把孤对电子给右侧环碳，右侧 C—O 键的电子回到氧。','只断一条 C—O 键，两个碳之间的键保留，六元环没有打开。','从背面接入的氮用虚楔表示。'],
+['转移质子','检查氧和氮的电荷','氧只剩一根键，带负电。氮形成四根键，带正电。经溶剂或其他氨分子传递质子，得到 OH 和 NH₂。','这里只画质子转移的净结果，省略传递质子的分子。','O⁻ 得到 H，NH₃⁺ 失去 H。'],
+['产物','为什么得到反式？','保留下来的 C—O 键朝前，新 C—N 键朝后。改从另一端进攻就得到它的镜像。在非手性条件下两者等量。','两个基团即使都画在六边形上方，也可以分处环的两面。看实楔和虚楔。','实楔朝前，虚楔朝后。']]],
+['PhMgBr + 环氧丙烷 → PhCH₂CH(OMgBr)CH₃ → PhCH₂CH(OH)CH₃','Ph 表示苯基。新碳碳键连在原来环氧丙烷的 CH₂ 端。',[
+['准备原料','把目标醇倒着拆','切开目标中的 Ph—CH₂ 键。苯基来自溴苯，另外三个碳来自异丙醇。异丙醇先脱水，再把双键变成环氧环。','两路分开制备。格氏试剂不能提前接触醇、水或酸。','两路原料制备示意，箭头只表示净转化。'],
+['开环','苯基进攻 CH₂','C—Mg 键的电子用于形成 Ph—CH₂ 键。CH₂—O 键断开，氧留在有甲基的碳上。','这里用 PhMgBr，苯环直接与 Mg 相连。','从右端进攻，原环氧氧留在左端。'],
+['酸化','把醇盐变成醇','开环完成后再酸化。氧负离子与质子结合，转为羟基。图中略去镁盐。','先开环，再酸化。顺序反过来会把 PhMgBr 转成苯。','H⁺ 简写表示酸性后处理。'],
+['产物','羟基在中间碳上','从右往左读，得到 PhCH₂CH(OH)CH₃，即 1-苯基丙-2-醇。','进攻点接入苯基，保留 C—O 键的碳才带 OH。','核对碳数　6 + 3 = 9']]],
+['PhCH₂MgBr + 环氧乙烷 →（酸化后）PhCH₂CH₂CH₂OH →（NaH，再加 EtBr）PhCH₂CH₂CH₂OEt','Et 表示乙基。用两份乙醇，一份制环氧乙烷，另一份与 PBr₃ 反应制溴乙烷。',[
+['准备原料','先看苯环到氧之间的三个碳','苄醇提供第一个 CH₂，先制苄溴，再制苄基溴化镁。其余两个 CH₂ 由环氧乙烷一起提供。','苄基是 PhCH₂，和上一题的 Ph 相差一个 CH₂。','两路原料制备示意，箭头只表示净转化。'],
+['开环','一次增加两个碳','苄基碳进攻环氧乙烷的一端，C—O 键电子回到氧上。两个 CH₂ 等价，进攻任一端结果相同。','不要把环氧乙烷的 C—C 键拆开。','新键把苄基碳与环氧乙烷的碳连在一起。'],
+['酸化','先得到 3-苯基丙-1-醇','酸性后处理将镁醇盐转为中性醇。分离、干燥后再做下一步。','此时只完成了碳链增长，目标右边的乙基还没接上。','从右到左读　PhCH₂—CH₂—CH₂—OH'],
+['成盐','让氧成为亲核体','NaH 中的 H⁻ 夺取羟基的 H，O—H 键的电子留给氧，生成醇钠并释放 H₂。','NaH 这一步是碱。不能把上一步的酸性水溶液直接拿来用。','调整画法，苯环现在放在左边。'],
+['制醚','再做一次威廉姆逊合成','另一份乙醇经 PBr₃ 转成溴乙烷。醇盐氧进攻溴乙烷的 CH₂，同时 Br⁻ 离去。','溴乙烷提供两个碳，产物的醚氧来自环氧乙烷。','新形成的是 O—CH₂CH₃ 键。'],
+['产物','按三段检查碳链','从苯环到氧有三个 CH₂，氧右侧是两个碳的乙基。','检查是否把 PhCH₂MgBr 误写成 PhMgBr。','碳数核对　7 + 2 + 2 = 11']]],
+['(CH₃)₂C—CH₂（氧桥）+ CH₃OH → (CH₃)₂C(OCH₃)CH₂OH','条件为少量 H₂SO₄。紫色是原环氧氧，蓝色是甲醇带来的氧。',[
+['质子化','先让氧桥带正电','环氧氧用孤对电子结合 H⁺。氧带正电后，两根 C—O 键更容易断裂。','此时亲核体是中性甲醇，不能在强酸中把它写成大量 CH₃O⁻。','紫色氧来自三元环，H⁺ 是酸的简写。'],
+['开环','甲醇进攻左边的三级碳','在这个底物中，左端三级碳更能稳定过渡态中发展的正电性。甲醇从背面进攻左端，左侧 C—O 键断开。','不需要先画出一个游离的三级碳正离子。酸性开环的取向也与底物有关。','左碳接入甲醇，右碳保留原来的氧。'],
+['脱质子','新接入的氧还有一个 H','甲醇氧形成了三根键，带正电。溶剂接走一个质子，O—H 键电子留给该氧，酸催化剂再生。','净质子转移用 H⁺ 简写。原环氧氧上的氢保留。','蓝色氧最终成为醚氧。'],
+['产物','右边的 CH₂ 变成 CH₂OH','甲氧基接在左边，羟基在右边。切换到四⑵比较相同底物的另一条路径。','OH 在保留原 C—O 键的一端。','左端 OCH₃　·　右端 OH']]],
+['(CH₃)₂C—CH₂（氧桥）+ CH₃OH → (CH₃)₂C(OH)CH₂OCH₃','原图标作 CH₂ONa，按讲义理解为甲醇钠 CH₃ONa。紫色为原环氧氧。',[
+['找位点','先看哪一端更好接近','甲醇钠提供 CH₃O⁻。右侧 CH₂ 比左侧连着两个甲基的碳更容易从背面接近。','碱性条件下，环氧氧没有预先质子化。','和四⑴使用完全相同的底物。'],
+['开环','甲氧负离子进攻右端','甲氧负离子进攻 CH₂，右侧 C—O 键电子回到紫色氧上。打开三元环能释放环张力。','甲氧负离子在这道题里充当亲核试剂。','右碳接入甲氧基，左碳保留氧。'],
+['取质子','原环氧氧从甲醇取氢','紫色 O⁻ 用孤对电子结合甲醇的羟基氢，甲醇的 O—H 键电子回到它自己的氧，重新生成 CH₃O⁻。','提供 H 的是另一分子甲醇。','甲氧负离子再生。'],
+['产物','左侧三级碳带 OH','右端变为 CH₂OCH₃。和酸催化路线相比，两种含氧基团的位置互换。','比较两种条件时，把三元环的左右方向固定。','左端 OH　·　右端 OCH₃']]]];let q=0,pos=0,run=false,last=0,out='',t,u,i;
+const K='#183644',G='#087b68',R='#c45125',B='#245ac1',P='#864491',cl=x=>Math.max(0,Math.min(1,x)),ease=x=>cl(x)**2*(3-2*cl(x));
+function txt(x,y,s,c=K,f=27,a=1){out+='<text text-anchor="middle" x="'+x+'" y="'+(y+f*.34)+'" style="font-size:'+f+'px" fill="'+c+'" opacity="'+a+'">'+s+'</text>'}
+function line(x,y,X,Y,c=K,a=1,d=''){out+='<path d="M'+x+' '+y+' L'+X+' '+Y+'" stroke="'+c+'" stroke-width="3.5" stroke-linecap="round" opacity="'+a+'" stroke-dasharray="'+d+'"/>'}
+function arrow(d){if(check.checked&&i<end&&t<.68)out+='<path d="M'+d+'" stroke="'+B+'" stroke-width="3" fill="none" marker-end="url(#head)" opacity="'+cl((.68-t)*6)+'" pathLength="1" stroke-dasharray="1" stroke-dashoffset="'+(run?.77*(1-ease(t/.4)):0)+'"/>'}
+function ring(x,y,r,ar=true){let p=(j,h)=>[x+h*Math.cos(j*Math.PI/3),y+h*Math.sin(j*Math.PI/3)];for(let j=0;j<6;j++){line(...p(j,r),...p(j+1,r));if(j===0||ar&&j%2===0)line(...p(j,r-12),...p(j+1,r-12))}}
+function epox(){
+let a=i?1:u,b=i===0?0:i===1?u:1;
+txt(175,116,'CH₃CH₂');line(230,116,263,116);txt(292,116,'CH');line(316,116,392,116);txt(430,116,'CH₂');line(301,135,350,213);txt(360,232,'O',G);txt(379,215,'⁻',G,25,a*(1-b));
+let x=500+68*b,y=53-15*b;line(451,97,x-21,y+16,R,1-b);txt(x,y,b>.75?'Br⁻':'Br',R);
+line(372,214,419,137,G,b);line(379,232,427+84*a,232,R,1-a);txt(446+84*a,232,'H',P);txt(590,232,'OH',B);txt(620,215,'⁻',B,23,1-a);line(459+84*a,232,563,232,G,a);
+if(!i){txt(557,232,':',B,23,1-u);arrow('554 226 Q500 161 459 218');arrow('402 227 Q390 178 363 210')}
+if(i===1){txt(355,204,'••',G,15,1-b);arrow('357 200 Q350 144 404 133');arrow('474 74 Q432 16 478 47')}
+txt(360,320,i===2?'1,2-环氧丁烷   +   NaBr   +   H₂O':'Na⁺ 为旁观离子',G,21)}
+const at=n=>i<n?0:i===n?u:1;
+function halo(x,y,r=39){out+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#dff2e9"/>'}
+function wedge(x,y,X,Y,hash,c=K,a=1){let dx=X-x,dy=Y-y,r=9/Math.hypot(dx,dy);for(let m=1;m<=48;m+=hash?8:1){let h=m/48;line(x+h*(dx-dy*r),y+h*(dy+dx*r),x+h*(dx+dy*r),y+h*(dy-dx*r),c,a)}}
+function ether(){
+let v=at(1),f=q?-1:1,b=352+f*(105+83*v),o=352-f*(158-70*v),z=o+f*-82;
+if(!i)halo(352,195);
+txt(352,195,'CH₂');line(352+f*34,195,b-f*24,195-56*v,R,1-v);txt(b,195-56*v,(q?'I':'Br')+(v>.7?'⁻':''),R);
+if(!q){for(let j=0;j<6;j++){let p=k=>[569+54*Math.cos(k*Math.PI/3),288+54*Math.sin(k*Math.PI/3)];line(...p(j),...p(j+1))}line(515,288,377,212)}
+else{line(329,213,272,267);txt(239,280,'H₃C')}
+txt(o,195,'O',G);line(o-19*f,195,z+20*f,195);txt(o-2,172,'⁻',G,22,1-v);txt(o+21*f,195,':',G,24,1-v);line(o+19*f,195,352-f*34,195,G,v);
+if(!q){txt(z,195,'CH');line(z,175,z,123);txt(z,102,'CH₃');line(z,216,z,266);txt(z,288,'CH₂CH₃')}
+else{txt(z,195,'C');wedge(z+6,177,z+38,104,true);txt(z+50,81,'C₂H₅');wedge(z+17,191,z+50,166,false);txt(z+84,156,'CH₃');line(z+9,214,z+43,267);txt(z+55,286,'H')}
+if(i===1){arrow(q?'489 182 Q425 85 369 170':'215 182 Q285 85 334 170');arrow(q?'287 193 Q258 128 248 172':'414 193 Q447 128 457 172')}
+txt(356,35,['先找 C—X 键','SN2　·　背面进攻','新键已形成'][i],G,19)}
+let flip=false;
+function amine(){
+let a=at(0),b=at(1),ox=360-115*a,oy=51+9*a,nx=607-128*a,ny=120-60*a;
+if(flip)out+='<g transform="translate(720 0) scale(-1 1)">';
+let pts=[[293,153],[427,153],[494,248],[427,341],[293,341],[226,248]];
+pts.forEach((p,j)=>line(...p,...pts[(j+1)%6]));
+wedge(293,153,ox+(a*2-1)*13,oy+20,false,P);wedge(427,153,ox+13,oy+20,false,R,1-a);wedge(427,153,nx-22,ny+19,true,G,a);
+if(flip)out+='</g>';
+let fx=x=>flip?720-x:x;
+txt(fx(ox),oy,a<.88?'O':b>.56?(flip?'OH':'HO'):'O⁻',P);
+txt(fx(nx),ny,b>.56?'NH₂':a>.85?'NH₃⁺':'NH₃',G);
+if(!i){txt(fx(572),120,':',G,24,1-a);if(flip)out+='<g transform="translate(720 0) scale(-1 1)">';arrow('572 129 Q514 192 437 160');arrow('396 106 Q433 49 380 51');if(flip)out+='</g>'}
+if(i===1){txt(fx(422-123*b),55,'H⁺',B,21,Math.sin(Math.PI*b));txt(360,232,'经溶剂传递质子',B,17)}
+if(i===2)txt(360,233,flip?'镜像产物 B':'镜像产物 A',G,18)}
+function prep(){
+let a=q===4;
+for(let j=0;j<2;j++){let y=106+j*156;txt(360,y-55,j?'制备环氧化物':'制备格氏试剂',G,19);
+let arr=j?(a?['异丙醇','丙烯','环氧丙烷']:['乙醇','乙烯','环氧乙烷']):(a?['溴苯','PhBr','PhMgBr']:['苄醇','PhCH₂Br','PhCH₂MgBr']);
+let cond=j?['浓硫酸、加热','过氧酸']:[a?'同一结构':'PBr₃','Mg / 无水乙醚'];
+if(!j&&a){txt(150,y,'溴苯  PhBr');txt(360,y-24,'Mg / 无水乙醚',B,18);txt(360,y,'⟶',G,36);txt(568,y,arr[2],G,26,.68+.32*ease(t/.65));continue}
+arr.forEach((s,k)=>{let v=k===0?1:.68+.32*ease((t-(k-1)*.47)/.45);txt(102+k*256,y,s,k===2?G:K,23,v);if(k<2){txt(230+k*256,y-26,cond[k],B,16);txt(230+k*256,y,'⟶',G,34)}})}}
+function finish(){let a=at(3),b=at(4);txt(156,187,'PhCH₂CH₂CH₂');line(257,187,298,187);txt(315,187,a>.75&&b<.55?'O⁻':'O',P);
+if(i===3){line(332,187,394+81*a,187,R,1-a);txt(410+81*a,187,'H',P);txt(570,187,a>.7?'H':'H⁻',B);line(429+81*a,187,552,187,G,a);arrow('548 177 Q486 77 421 168');arrow('366 183 Q361 131 320 166');txt(360,302,'NaH　·　放出 H₂',G,21)}
+else{let x=505-88*b;line(341,187,x-34,187,G,b);txt(x,187,'CH₂');line(x,206,x+38,258);txt(x+61,279,'CH₃');line(x+34,187,586,187,R,1-b);txt(612,187,b>.55?'Br⁻':'Br',R);arrow('343 181 Q415 77 491 166');arrow('562 181 Q585 120 608 166');txt(360,61,'乙基来自另一份乙醇',G,21)}}
+function openRing(){
+if(q<6&&!i)return prep();if(q===5&&i>=3)return finish();
+let acid=q===6,base=q===7,g=q<6,a=at(1),b=at(2),h=at(0),dir=acid?-1:1,L=264,U=456,y=178,ox=360-dir*96*a,oy=70,tx=360+dir*96,ny=317-48*a,nx=tx+dir*(113-113*a);
+txt(360,24,!i?(acid?'少量 H₂SO₄':'CH₃ONa / CH₃OH'):i===1?'背面进攻':i===2?'质子转移':'开环产物',G,18);
+if(!i&&base)halo(U,y);
+txt(L,y,q===4?'CH':q===5?'CH₂':'C');txt(U,y,'CH₂');line(L+34,y,U-35,y);
+if(q!==5){line(L-24,y,162,y);txt(122,y,'H₃C');if(!g){line(L-13,y-17,209,y-64);txt(181,y-79,'H₃C')}}
+let fixed=360-dir*96;line(fixed+dir*14*(1-a),y-20,ox-dir*13*(1-a),oy+19,P);line(tx-dir*16,y-20,ox+dir*13,oy+19,R,1-a);
+txt(ox,oy,'O',P);
+if(acid){let x=537-(537-ox-51)*h;line(ox+18,oy,x-15,oy,G,h);txt(x,oy,h>.7?'H':'H⁺',B);txt(ox-20,oy-13,'⁺',P,24,h);if(!i){txt(383,70,':',P,22,1-h);arrow('385 76 Q456 139 514 78')}}
+else{txt(ox-19,oy-12,'⁻',P,24,a*(1-b));if(i>=2){let x=97+112*b;txt(x,70,g&&b<.5?'H⁺':'H',B);line(x+17,70,ox-17,70,G,b);if(base){txt(41,70,b>.6?'H₃CO⁻':'H₃CO',K,21);line(73,70,x-13,70,R,1-b);arrow('79 70 Q82 111 57 88')}arrow('240 63 Q165 4 110 58')}}
+if(i>=1||base){
+line(tx,y+22,nx,ny-22,G,a);
+if(g){txt(nx+(q===5?18:0),ny,q===4?'Ph':'CH₂Ph',G);if(i===1){line(nx+7,ny-21,nx+34,ny-75,R,1-a);txt(nx+54,ny-92,'MgBr',R,22,1-a);arrow('585 270 Q549 207 479 199')}}
+else{txt(nx,ny,'O',B);line(nx+19*dir,ny,nx+50*dir,ny);txt(nx+dir*86,ny,acid?'H₃C':'CH₃',B);txt(nx-22*dir,ny,':',B,20,1-a);
+if(acid){let x=nx+60+106*b;line(nx+18,ny,x-15,ny,R,1-b);txt(x,ny,b>.6?'H⁺':'H',B,24,i===3?0:1);txt(nx+14,ny-20,'⁺',B,22,a*(1-b));if(i===2)arrow('297 276 Q282 329 265 290')}
+else txt(nx+7,ny-20,'⁻',B,24,1-a);
+if(i===1)arrow(acid?'174 310 Q254 289 262 203':'546 310 Q476 289 458 203')}
+if(i===1)arrow(acid?'315 118 Q269 55 337 68':'406 118 Q460 55 381 68')}
+}function draw(){i=Math.min(end,Math.floor(pos));t=pos-i;u=ease((t-.44)/.46);let s=data[q][2][i];out='<defs><marker id="head" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="'+B+'" d="M0 0L7 3.5L0 7Z"/></marker></defs>';[ether,ether,epox,amine,openRing,openRing,openRing,openRing][q]();svg.innerHTML=out;svg.setAttribute('aria-label',s[1]);['title','ex','tip','caption'].forEach((id,j)=>$('#'+id).textContent=s[j+1]);$('#ix').textContent=routes[q].textContent+'　 /　步骤 '+(i+1)+' / '+endPlus();bar.value=pos;$('#prev').disabled=pos===0;$('#next').disabled=i===end;$('#play').textContent=run?'Ⅱ 暂停':pos===end?'↻ 重播':'▶ 播放';document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-current',i===j))}
+function seek(v){run=false;pos=Math.max(0,Math.min(end,v));draw()}
+function load(n){q=n;flip=false;$("#mirror").hidden=q!==3;$("#swap").hidden=q<6;$("#swap").textContent=q===6?"同一步看碱催化 ⇄":"同一步看酸催化 ⇄";routes.forEach((b,j)=>b.setAttribute('aria-pressed',q===j));$('nav').innerHTML=data[q][2].map((s,j)=>'<button onclick="seek('+j+')"><span>0'+(j+1)+'</span>'+s[0]+'</button>').join('');$('#eq').textContent=data[q][0];$('#sub').textContent=data[q][1];end=bar.max=data[q][2].length-1;seek(0)}
+routes.forEach((b,j)=>b.onclick=()=>load(j));bar.oninput=()=>seek(+bar.value);check.onchange=draw;$('#prev').onclick=()=>seek(Math.ceil(pos)-1);$('#next').onclick=()=>seek(i+1);
+$('#play').onclick=()=>{if(pos===end)pos=0;run=!run;last=performance.now();draw()};
+function tick(now){if(run){pos=Math.min(end,pos+Math.max(0,Math.min(100,now-last))*$('select').value/4650);last=now;if(pos===end)run=false;draw()}requestAnimationFrame(tick)}$("#swap").onclick=()=>{let p=pos;load(13-q);seek(p)};$("#mirror").onclick=()=>{flip=!flip;draw()};load(0);tick(0)
+</script>
+
+
